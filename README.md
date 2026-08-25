@@ -1,5 +1,5 @@
-# Cold-EQS  
-**Quality Over Clicks: Intrinsic Quality–Driven Iterative Reinforcement Learning for Cold-Start E-Commerce Query Suggestion**
+# QualEQS
+**Quality Over Clicks: Iterative Reinforcement Learning for Early-Stage E-Commerce Query Suggestion**
 
 This repository is under preparation. The code, dataset, and models are currently undergoing internal review for disclosure compliance.
 
